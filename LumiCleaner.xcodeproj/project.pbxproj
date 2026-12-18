@@ -1,0 +1,499 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* LumiCleanerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000010000000000000001 /* LumiCleanerApp.swift */; };
+		A10000020000000000000001 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000020000000000000001 /* AppEnvironment.swift */; };
+		A10000030000000000000001 /* MainWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000030000000000000001 /* MainWindowView.swift */; };
+		A10000040000000000000001 /* SidebarNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000040000000000000001 /* SidebarNavigation.swift */; };
+		A10000050000000000000001 /* MenuBarMemoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000050000000000000001 /* MenuBarMemoryView.swift */; };
+		A10000060000000000000001 /* PrivilegedHelperClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000060000000000000001 /* PrivilegedHelperClient.swift */; };
+		A10000070000000000000001 /* PermissionStatusService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000070000000000000001 /* PermissionStatusService.swift */; };
+		A10000080000000000000001 /* OnboardingWizardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000080000000000000001 /* OnboardingWizardView.swift */; };
+		A10000090000000000000001 /* PermissionCenterSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000090000000000000001 /* PermissionCenterSheet.swift */; };
+		A10000100000000000000001 /* MemoryDashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000100000000000000001 /* MemoryDashboardViewModel.swift */; };
+		A10000110000000000000001 /* MemoryDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000110000000000000001 /* MemoryDashboardView.swift */; };
+		A10000150000000000000001 /* AISettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000170000000000000001 /* AISettingsViewModel.swift */; };
+		A10000160000000000000001 /* AISettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000180000000000000001 /* AISettingsView.swift */; };
+		A10000170000000000000001 /* AIScoreBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000190000000000000001 /* AIScoreBadge.swift */; };
+		A10000180000000000000001 /* AIExplainPopover.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000200000000000000001 /* AIExplainPopover.swift */; };
+		A10000190000000000000001 /* AppUninstallerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000210000000000000001 /* AppUninstallerViewModel.swift */; };
+		A10000200000000000000001 /* AppUninstallerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000220000000000000001 /* AppUninstallerView.swift */; };
+		A10000210000000000000001 /* AppDetailDrawerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000230000000000000001 /* AppDetailDrawerView.swift */; };
+		A10000220000000000000001 /* OrphanCleanerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000240000000000000001 /* OrphanCleanerViewModel.swift */; };
+		A10000230000000000000001 /* OrphanCleanerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000250000000000000001 /* OrphanCleanerView.swift */; };
+		A10000240000000000000001 /* CacheCleanerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000260000000000000001 /* CacheCleanerViewModel.swift */; };
+		A10000250000000000000001 /* CacheCleanerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000270000000000000001 /* CacheCleanerView.swift */; };
+		A10000260000000000000001 /* ArchiveCleanerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000280000000000000001 /* ArchiveCleanerViewModel.swift */; };
+		A10000270000000000000001 /* ArchiveCleanerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000290000000000000001 /* ArchiveCleanerView.swift */; };
+		A10000280000000000000001 /* BinarySlimmerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000300000000000000001 /* BinarySlimmerViewModel.swift */; };
+		A10000290000000000000001 /* BinarySlimmerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000310000000000000001 /* BinarySlimmerView.swift */; };
+		A10000300000000000000001 /* SmartCleanViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000320000000000000001 /* SmartCleanViewModel.swift */; };
+		A10000310000000000000001 /* CleanReportCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000330000000000000001 /* CleanReportCardView.swift */; };
+		A10000320000000000000001 /* SmartCleanHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000340000000000000001 /* SmartCleanHomeView.swift */; };
+		A10000330000000000000001 /* SharedUIComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000350000000000000001 /* SharedUIComponents.swift */; };
+		A10000340000000000000001 /* MenuBarStatusController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000360000000000000001 /* MenuBarStatusController.swift */; };
+		A10000350000000000000001 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = B10000370000000000000001 /* AppIcon.icns */; };
+		A10000120000000000000001 /* LumiCore in Frameworks */ = {isa = PBXBuildFile; productRef = E10000010000000000000001 /* LumiCore */; };
+		A10000130000000000000001 /* LumiCleanerHelper in Embed Helper Executable */ = {isa = PBXBuildFile; fileRef = B20000020000000000000001 /* LumiCleanerHelper */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		A10000140000000000000001 /* com.lumicleaner.app.helper.plist in Embed LaunchDaemon Plist */ = {isa = PBXBuildFile; fileRef = B10000150000000000000001 /* com.lumicleaner.app.helper.plist */; };
+		A20000010000000000000001 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000120000000000000001 /* main.swift */; };
+		A20000020000000000000001 /* HelperToolListener.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000130000000000000001 /* HelperToolListener.swift */; };
+		A20000030000000000000001 /* ClientSignatureVerifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000140000000000000001 /* ClientSignatureVerifier.swift */; };
+		A20000040000000000000001 /* LumiCoreFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = E10000020000000000000001 /* LumiCoreFoundation */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D10000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F00000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T20000010000000000000001;
+			remoteInfo = LumiCleanerHelper;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C10000010000000000000001 /* Embed Helper Executable */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 6;
+			files = (
+				A10000130000000000000001 /* LumiCleanerHelper in Embed Helper Executable */,
+			);
+			name = "Embed Helper Executable";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C10000020000000000000001 /* Embed LaunchDaemon Plist */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/LaunchDaemons;
+			dstSubfolderSpec = 1;
+			files = (
+				A10000140000000000000001 /* com.lumicleaner.app.helper.plist in Embed LaunchDaemon Plist */,
+			);
+			name = "Embed LaunchDaemon Plist";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B10000010000000000000001 /* LumiCleanerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/LumiCleanerApp.swift; sourceTree = "<group>"; };
+		B10000020000000000000001 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/AppEnvironment.swift; sourceTree = "<group>"; };
+		B10000030000000000000001 /* MainWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/MainWindowView.swift; sourceTree = "<group>"; };
+		B10000040000000000000001 /* SidebarNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/SidebarNavigation.swift; sourceTree = "<group>"; };
+		B10000050000000000000001 /* MenuBarMemoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/MenuBarMemoryView.swift; sourceTree = "<group>"; };
+		B10000060000000000000001 /* PrivilegedHelperClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/PrivilegedHelperClient.swift; sourceTree = "<group>"; };
+		B10000070000000000000001 /* PermissionStatusService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/PermissionGuide/PermissionStatusService.swift; sourceTree = "<group>"; };
+		B10000080000000000000001 /* OnboardingWizardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/PermissionGuide/OnboardingWizardView.swift; sourceTree = "<group>"; };
+		B10000090000000000000001 /* PermissionCenterSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/PermissionGuide/PermissionCenterSheet.swift; sourceTree = "<group>"; };
+		B10000100000000000000001 /* MemoryDashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/MemoryOptimizer/MemoryDashboardViewModel.swift; sourceTree = "<group>"; };
+		B10000110000000000000001 /* MemoryDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/MemoryOptimizer/MemoryDashboardView.swift; sourceTree = "<group>"; };
+		B10000120000000000000001 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Helper/main.swift; sourceTree = "<group>"; };
+		B10000130000000000000001 /* HelperToolListener.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Helper/HelperToolListener.swift; sourceTree = "<group>"; };
+		B10000140000000000000001 /* ClientSignatureVerifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Helper/ClientSignatureVerifier.swift; sourceTree = "<group>"; };
+		B10000150000000000000001 /* com.lumicleaner.app.helper.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Helper/com.lumicleaner.app.helper.plist; sourceTree = "<group>"; };
+		B10000160000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = App/Info.plist; sourceTree = "<group>"; };
+		B10000170000000000000001 /* AISettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/AIAdvisor/AISettingsViewModel.swift; sourceTree = "<group>"; };
+		B10000180000000000000001 /* AISettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/AIAdvisor/AISettingsView.swift; sourceTree = "<group>"; };
+		B10000190000000000000001 /* AIScoreBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/AIAdvisor/AIScoreBadge.swift; sourceTree = "<group>"; };
+		B10000200000000000000001 /* AIExplainPopover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/AIAdvisor/AIExplainPopover.swift; sourceTree = "<group>"; };
+		B10000210000000000000001 /* AppUninstallerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/AppUninstaller/AppUninstallerViewModel.swift; sourceTree = "<group>"; };
+		B10000220000000000000001 /* AppUninstallerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/AppUninstaller/AppUninstallerView.swift; sourceTree = "<group>"; };
+		B10000230000000000000001 /* AppDetailDrawerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/AppUninstaller/AppDetailDrawerView.swift; sourceTree = "<group>"; };
+		B10000240000000000000001 /* OrphanCleanerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/OrphanCleaner/OrphanCleanerViewModel.swift; sourceTree = "<group>"; };
+		B10000250000000000000001 /* OrphanCleanerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/OrphanCleaner/OrphanCleanerView.swift; sourceTree = "<group>"; };
+		B10000260000000000000001 /* CacheCleanerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/CacheCleaner/CacheCleanerViewModel.swift; sourceTree = "<group>"; };
+		B10000270000000000000001 /* CacheCleanerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/CacheCleaner/CacheCleanerView.swift; sourceTree = "<group>"; };
+		B10000280000000000000001 /* ArchiveCleanerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/ArchiveCleaner/ArchiveCleanerViewModel.swift; sourceTree = "<group>"; };
+		B10000290000000000000001 /* ArchiveCleanerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/ArchiveCleaner/ArchiveCleanerView.swift; sourceTree = "<group>"; };
+		B10000300000000000000001 /* BinarySlimmerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/BinarySlimmer/BinarySlimmerViewModel.swift; sourceTree = "<group>"; };
+		B10000310000000000000001 /* BinarySlimmerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/BinarySlimmer/BinarySlimmerView.swift; sourceTree = "<group>"; };
+		B10000320000000000000001 /* SmartCleanViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/SmartClean/SmartCleanViewModel.swift; sourceTree = "<group>"; };
+		B10000330000000000000001 /* CleanReportCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/SmartClean/CleanReportCardView.swift; sourceTree = "<group>"; };
+		B10000340000000000000001 /* SmartCleanHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Modules/SmartClean/SmartCleanHomeView.swift; sourceTree = "<group>"; };
+		B10000350000000000000001 /* SharedUIComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/SharedUIComponents.swift; sourceTree = "<group>"; };
+		B10000360000000000000001 /* MenuBarStatusController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/MenuBarStatusController.swift; sourceTree = "<group>"; };
+		B10000370000000000000001 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = App/AppIcon.icns; sourceTree = "<group>"; };
+		B20000010000000000000001 /* LumiCleaner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LumiCleaner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B20000020000000000000001 /* LumiCleanerHelper */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = LumiCleanerHelper; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F10000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000120000000000000001 /* LumiCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F20000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20000040000000000000001 /* LumiCoreFoundation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G10000010000000000000001 /* Sources */,
+				G20000010000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10000010000000000000001 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				B10000010000000000000001 /* LumiCleanerApp.swift */,
+				B10000020000000000000001 /* AppEnvironment.swift */,
+				B10000030000000000000001 /* MainWindowView.swift */,
+				B10000040000000000000001 /* SidebarNavigation.swift */,
+				B10000050000000000000001 /* MenuBarMemoryView.swift */,
+				B10000160000000000000001 /* Info.plist */,
+				B10000060000000000000001 /* PrivilegedHelperClient.swift */,
+				B10000070000000000000001 /* PermissionStatusService.swift */,
+				B10000080000000000000001 /* OnboardingWizardView.swift */,
+				B10000090000000000000001 /* PermissionCenterSheet.swift */,
+				B10000100000000000000001 /* MemoryDashboardViewModel.swift */,
+				B10000110000000000000001 /* MemoryDashboardView.swift */,
+				B10000170000000000000001 /* AISettingsViewModel.swift */,
+				B10000180000000000000001 /* AISettingsView.swift */,
+				B10000190000000000000001 /* AIScoreBadge.swift */,
+				B10000200000000000000001 /* AIExplainPopover.swift */,
+				B10000210000000000000001 /* AppUninstallerViewModel.swift */,
+				B10000220000000000000001 /* AppUninstallerView.swift */,
+				B10000230000000000000001 /* AppDetailDrawerView.swift */,
+				B10000240000000000000001 /* OrphanCleanerViewModel.swift */,
+				B10000250000000000000001 /* OrphanCleanerView.swift */,
+				B10000260000000000000001 /* CacheCleanerViewModel.swift */,
+				B10000270000000000000001 /* CacheCleanerView.swift */,
+				B10000280000000000000001 /* ArchiveCleanerViewModel.swift */,
+				B10000290000000000000001 /* ArchiveCleanerView.swift */,
+				B10000300000000000000001 /* BinarySlimmerViewModel.swift */,
+				B10000310000000000000001 /* BinarySlimmerView.swift */,
+				B10000320000000000000001 /* SmartCleanViewModel.swift */,
+				B10000330000000000000001 /* CleanReportCardView.swift */,
+				B10000340000000000000001 /* SmartCleanHomeView.swift */,
+				B10000350000000000000001 /* SharedUIComponents.swift */,
+				B10000360000000000000001 /* MenuBarStatusController.swift */,
+				B10000370000000000000001 /* AppIcon.icns */,
+				B10000120000000000000001 /* main.swift */,
+				B10000130000000000000001 /* HelperToolListener.swift */,
+				B10000140000000000000001 /* ClientSignatureVerifier.swift */,
+				B10000150000000000000001 /* com.lumicleaner.app.helper.plist */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+		G20000010000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B20000010000000000000001 /* LumiCleaner.app */,
+				B20000020000000000000001 /* LumiCleanerHelper */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10000010000000000000001 /* LumiCleaner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L10000010000000000000001 /* Build configuration list for PBXNativeTarget "LumiCleaner" */;
+			buildPhases = (
+				S10000010000000000000001 /* Sources */,
+				R10000010000000000000001 /* Resources */,
+				F10000010000000000000001 /* Frameworks */,
+				C10000010000000000000001 /* Embed Helper Executable */,
+				C10000020000000000000001 /* Embed LaunchDaemon Plist */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D20000010000000000000001 /* PBXTargetDependency */,
+			);
+			name = LumiCleaner;
+			packageProductDependencies = (
+				E10000010000000000000001 /* LumiCore */,
+			);
+			productName = LumiCleaner;
+			productReference = B20000010000000000000001 /* LumiCleaner.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T20000010000000000000001 /* LumiCleanerHelper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = L20000010000000000000001 /* Build configuration list for PBXNativeTarget "LumiCleanerHelper" */;
+			buildPhases = (
+				S20000010000000000000001 /* Sources */,
+				F20000010000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LumiCleanerHelper;
+			packageProductDependencies = (
+				E10000020000000000000001 /* LumiCoreFoundation */,
+			);
+			productName = LumiCleanerHelper;
+			productReference = B20000020000000000000001 /* LumiCleanerHelper */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F00000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					T10000010000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					T20000010000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = L00000010000000000000001 /* Build configuration list for PBXProject "LumiCleaner" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh_CN,
+				en,
+				Base,
+			);
+			mainGroup = G00000010000000000000001;
+			packageReferences = (
+				P10000010000000000000001 /* XCLocalSwiftPackageReference "Packages/LumiCore" */,
+			);
+			productRefGroup = G20000010000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T10000010000000000000001 /* LumiCleaner */,
+				T20000010000000000000001 /* LumiCleanerHelper */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		R10000010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000350000000000000001 /* AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		S10000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* LumiCleanerApp.swift in Sources */,
+				A10000020000000000000001 /* AppEnvironment.swift in Sources */,
+				A10000030000000000000001 /* MainWindowView.swift in Sources */,
+				A10000040000000000000001 /* SidebarNavigation.swift in Sources */,
+				A10000050000000000000001 /* MenuBarMemoryView.swift in Sources */,
+				A10000060000000000000001 /* PrivilegedHelperClient.swift in Sources */,
+				A10000070000000000000001 /* PermissionStatusService.swift in Sources */,
+				A10000080000000000000001 /* OnboardingWizardView.swift in Sources */,
+				A10000090000000000000001 /* PermissionCenterSheet.swift in Sources */,
+				A10000100000000000000001 /* MemoryDashboardViewModel.swift in Sources */,
+				A10000110000000000000001 /* MemoryDashboardView.swift in Sources */,
+				A10000150000000000000001 /* AISettingsViewModel.swift in Sources */,
+				A10000160000000000000001 /* AISettingsView.swift in Sources */,
+				A10000170000000000000001 /* AIScoreBadge.swift in Sources */,
+				A10000180000000000000001 /* AIExplainPopover.swift in Sources */,
+				A10000190000000000000001 /* AppUninstallerViewModel.swift in Sources */,
+				A10000200000000000000001 /* AppUninstallerView.swift in Sources */,
+				A10000210000000000000001 /* AppDetailDrawerView.swift in Sources */,
+				A10000220000000000000001 /* OrphanCleanerViewModel.swift in Sources */,
+				A10000230000000000000001 /* OrphanCleanerView.swift in Sources */,
+				A10000240000000000000001 /* CacheCleanerViewModel.swift in Sources */,
+				A10000250000000000000001 /* CacheCleanerView.swift in Sources */,
+				A10000260000000000000001 /* ArchiveCleanerViewModel.swift in Sources */,
+				A10000270000000000000001 /* ArchiveCleanerView.swift in Sources */,
+				A10000280000000000000001 /* BinarySlimmerViewModel.swift in Sources */,
+				A10000290000000000000001 /* BinarySlimmerView.swift in Sources */,
+				A10000300000000000000001 /* SmartCleanViewModel.swift in Sources */,
+				A10000310000000000000001 /* CleanReportCardView.swift in Sources */,
+				A10000320000000000000001 /* SmartCleanHomeView.swift in Sources */,
+				A10000330000000000000001 /* SharedUIComponents.swift in Sources */,
+				A10000340000000000000001 /* MenuBarStatusController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		S20000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20000010000000000000001 /* main.swift in Sources */,
+				A20000020000000000000001 /* HelperToolListener.swift in Sources */,
+				A20000030000000000000001 /* ClientSignatureVerifier.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D20000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T20000010000000000000001 /* LumiCleanerHelper */;
+			targetProxy = D10000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		K00000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		K00000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		K10000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lumicleaner.app;
+				PRODUCT_NAME = LumiCleaner;
+			};
+			name = Debug;
+		};
+		K10000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Developer ID Application";
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lumicleaner.app;
+				PRODUCT_NAME = LumiCleaner;
+			};
+			name = Release;
+		};
+		K20000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				ENABLE_DEBUG_DYLIB = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lumicleaner.app.helper;
+				PRODUCT_NAME = LumiCleanerHelper;
+			};
+			name = Debug;
+		};
+		K20000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Developer ID Application";
+				ENABLE_DEBUG_DYLIB = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lumicleaner.app.helper;
+				PRODUCT_NAME = LumiCleanerHelper;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		L00000010000000000000001 /* Build configuration list for PBXProject "LumiCleaner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				K00000010000000000000001 /* Debug */,
+				K00000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		L10000010000000000000001 /* Build configuration list for PBXNativeTarget "LumiCleaner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				K10000010000000000000001 /* Debug */,
+				K10000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		L20000010000000000000001 /* Build configuration list for PBXNativeTarget "LumiCleanerHelper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				K20000010000000000000001 /* Debug */,
+				K20000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		P10000010000000000000001 /* XCLocalSwiftPackageReference "Packages/LumiCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/LumiCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E10000010000000000000001 /* LumiCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = P10000010000000000000001 /* XCLocalSwiftPackageReference "Packages/LumiCore" */;
+			productName = LumiCore;
+		};
+		E10000020000000000000001 /* LumiCoreFoundation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = P10000010000000000000001 /* XCLocalSwiftPackageReference "Packages/LumiCore" */;
+			productName = LumiCoreFoundation;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F00000010000000000000001 /* Project object */;
+}
